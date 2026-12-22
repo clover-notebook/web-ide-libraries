@@ -1,0 +1,5 @@
+# Checksums depend on the exact bytes, so Git must not change line endings.
+* -text
+# Third-party code. GitHub folds it in pull requests.
+*.c linguist-vendored linguist-generated
+*.h linguist-vendored linguist-generated

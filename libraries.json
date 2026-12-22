@@ -1,0 +1,120 @@
+{
+  "cjson": {
+    "name": "cJSON",
+    "version": "1.7.19",
+    "license": "MIT",
+    "source": "https://github.com/DaveGamble/cJSON",
+    "files": {
+      "LICENSE": "732884bb2b5adf43f599a580e8ad9a613b471b7c5c33b7c93488589588506fe1",
+      "cJSON.c": "298581a04a36c0165da4b0aade235c23088cb2faa58651d720ea2f3706ed0b0d",
+      "cJSON.h": "25b0145150d500498e4d209cec69c18c42cf818bffcc54690be3b895a2a16dee"
+    }
+  },
+  "kann": {
+    "name": "KANN",
+    "version": "r557",
+    "license": "MIT",
+    "source": "https://github.com/attractivechaos/kann",
+    "files": {
+      "LICENSE.txt": "eb718149e41818979b1e645ac9023b5802b1047fc8e016f9ca35ba76da2a20f6",
+      "kann.c": "ca957f412ec411239f408fc86d319090ba681228aafc126364adcd66e1b7eaa6",
+      "kann.h": "274c5afca1d348e2b2a863eff4711ae5ca60389e22a0a95b2b1dc597ac282e40",
+      "kautodiff.c": "19a9c9242ba2eb297bea335bb65f5ed30660bbf5ad812984e521d42d38e3b2a0",
+      "kautodiff.h": "5d4c353a46df71bf7c4f1b20308c81419fbc88fcf25e2006fe034795f22321ad"
+    }
+  },
+  "kissfft": {
+    "name": "KISS FFT",
+    "version": "131.1.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/mborgerding/kissfft",
+    "files": {
+      "COPYING": "a2840585f8411be8e6826a31ef15ae65c950bd74a2437a73b013398a934ad0c6",
+      "LICENSE.txt": "4d6bcab46f27d6d0c878e8305d4bdcfe040d52bf6656b9771f04c9fb9902c0ed",
+      "_kiss_fft_guts.h": "dd1731891d0fff0e297198847de39216c5c8b9677ea4fe53160d1f6c74218d40",
+      "kiss_fft.c": "3e8af99313c7e94f952ac12db46d3d5c5dd4a9bf93e0c32d43efa5fe39724051",
+      "kiss_fft.h": "9d6c7ddf520932c0aad669c86c064a24e571e594681be9f1491c14c9c9c75693",
+      "kiss_fft_log.h": "48b089fccb815b535dcbee88bbcabac702b5f29408563d2cc1d8a311be089afc",
+      "kiss_fftr.c": "128b651120725e8d55f6b9edf5d44b06dc022b260894eac078c6ff8aa7159561",
+      "kiss_fftr.h": "a0f72c1bddc3126d7a51ad80e965b58f6af77e4419aa882a0b11951e783632a8"
+    }
+  },
+  "microui": {
+    "name": "microui",
+    "version": "2.02",
+    "license": "MIT",
+    "source": "https://github.com/rxi/microui",
+    "files": {
+      "LICENSE": "12524822604d3a9f910c9fd92fe94e3864067990bf48f594638eaec7917376b8",
+      "microui.c": "880ce7e017fe307553586c9ba8291e9d9f56cdb20bc4188df072f1e8bd9af6dd",
+      "microui.h": "9aa08e7f58c2152dbfcb4d7deb1f5d79ab1bf0c2809d87f3ff89dc34e24d0c63"
+    }
+  },
+  "miniaudio": {
+    "name": "miniaudio",
+    "version": "0.11.26",
+    "license": "Public domain or MIT-0",
+    "source": "https://github.com/mackron/miniaudio",
+    "files": {
+      "LICENSE": "59c8310481cc9f984ea1a67edca1a6193985694d864a674d7a47a0be036c5722",
+      "miniaudio.h": "6b376c7fbb1352ba1e0e432ab66069b335ea9405e45cb6c30b97ef0f3c9c3e0e"
+    }
+  },
+  "raymath": {
+    "name": "raymath",
+    "version": "2.0, from raylib 5.5",
+    "license": "zlib",
+    "source": "https://github.com/raysan5/raylib",
+    "files": {
+      "LICENSE": "6e8cf5cadc8b3ee7d4f6f9923aac47648d1d99e16aada9ec4dbd554c11ac1833",
+      "raymath.h": "9fa884cf6b6a4701bc13a7000d6e303a9f2db3695d6b45d4b20ff6e18b971d31"
+    }
+  },
+  "sqlite": {
+    "name": "SQLite",
+    "version": "3.55.0",
+    "license": "Public domain",
+    "source": "https://sqlite.org",
+    "files": {
+      "LICENSE": "d8f1b04ef229780480712e3c84e312479a274138fdea102020581cbc81c649b7",
+      "sqlite3.c": "d16663a4682aed21b2e595c68d94758b94c1efba655636093cf18f12b4c1df5a",
+      "sqlite3.h": "40f64c4288bb9ec835d5f8926bfcbb610e715af625d4041a4d82beaaa3945ed6"
+    }
+  },
+  "stb": {
+    "name": "stb_ds, stb_image, stb_image_resize2, stb_image_write",
+    "version": "0.98, 2.30, 2.18, 1.16",
+    "license": "MIT or public domain",
+    "source": "https://github.com/nothings/stb",
+    "files": {
+      "LICENSE": "200dab47499993b0a8858437d05b601dc62079de2c97f31965e591990c5a2de9",
+      "stb_ds.h": "02168751f5abc9f4d1fe697026864c9a48ba36da8a58980ad7eadfa0303606e3",
+      "stb_image.h": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3",
+      "stb_image_resize2.h": "173e654634f6ccaad98f603e686ea212eec1fe8ea6d2a5e5e8056efa10ae3880",
+      "stb_image_write.h": "cbd5f0ad7a9cf4468affb36354a1d2338034f2c12473cf1a8e32053cb6914a05"
+    }
+  },
+  "tinysoundfont": {
+    "name": "TinySoundFont, TinyMidiLoader",
+    "version": "0.9, 0.7",
+    "license": "MIT (tsf.h), zlib (tml.h)",
+    "source": "https://github.com/schellingb/TinySoundFont",
+    "files": {
+      "LICENSE": "7862dc58bdc360bb2cebfea3e9756c0505cde9222b518c3a16967ef72662c749",
+      "tml.h": "e0136a411378f27f20894bf8132f53dcb5240c148cb56ab09283e4c4454b6ae8",
+      "tsf.h": "e531a86a2f0ff61b7188cdf6a19aeae7d8ea169428b296670ad1e92af5bb430d"
+    }
+  },
+  "unity": {
+    "name": "Unity",
+    "version": "2.7.2",
+    "license": "MIT",
+    "source": "https://github.com/ThrowTheSwitch/Unity",
+    "files": {
+      "LICENSE.txt": "ec6cf55f05ba2aa538b9677b2481b9ac14a87c63594fce8a0677d4f71c583980",
+      "unity.c": "c9b35a0467e3b2d4ea2ddb86925c322a67a2922aa1a48f732d1dc1237a5b998b",
+      "unity.h": "5d8e2e8a0ae4b6e8a2dd55376a7b7064b3577e57ed6d58d3970aa18d5e954796",
+      "unity_internals.h": "7c47a4ca1d74a8f190c4481682c9bb318da8f5d74c8fcff72d13ac5438846cd8"
+    }
+  }
+}
