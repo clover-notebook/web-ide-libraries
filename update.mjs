@@ -9,7 +9,13 @@ const before = readFileSync(list, "utf8");
 const libraries = JSON.parse(before);
 for (const { name } of readdirSync(new URL(".", import.meta.url), {
   withFileTypes: true,
-}).filter((entry) => entry.isDirectory() && !entry.name.startsWith("."))) {
+}).filter(
+  (entry) =>
+    entry.isDirectory() &&
+    !entry.name.startsWith(".") &&
+    // Documentation, not a library
+    entry.name !== "docs",
+)) {
   const library = libraries[name];
   if (!library) throw Error(`Describe ${name} in libraries.json first.`);
   const folder = new URL(name + "/", import.meta.url);
