@@ -38,6 +38,8 @@ int main(void) {
 }
 ```
 
+<img src="../images/sdl.webp" width="480" alt="A green square on a dark background">
+
 ## Start and end
 
 | Function | What Clover does |
@@ -70,6 +72,22 @@ All of them return `false` when there is no open window. A frame can contain 30,
 | [`SDL_RenderRect`](https://wiki.libsdl.org/SDL3/SDL_RenderRect) | Draws the outline of a rectangle, or of the window for `NULL` |
 | [`SDL_RenderFillRect`](https://wiki.libsdl.org/SDL3/SDL_RenderFillRect) | Draws a filled rectangle, or fills the window for `NULL` |
 | [`SDL_RenderPresent`](https://wiki.libsdl.org/SDL3/SDL_RenderPresent) | Shows the frame and waits for the next one, up to 60 per second |
+
+For example, before `SDL_RenderPresent`:
+
+```c
+SDL_SetRenderDrawColor(renderer, 18, 24, 35, 255);
+SDL_RenderClear(renderer);
+SDL_SetRenderDrawColor(renderer, 104, 232, 183, 255);
+SDL_RenderLine(renderer, 30, 110, 120, 40);
+SDL_FRect outline = {180, 40, 100, 70}, filled = {330, 40, 100, 70};
+SDL_RenderRect(renderer, &outline);
+SDL_RenderFillRect(renderer, &filled);
+for (int i = 0; i < 100; i++)
+    SDL_RenderPoint(renderer, 480 + i % 10 * 9, 40 + i / 10 * 8);
+```
+
+<img src="../images/sdl-shapes.webp" width="600" alt="A line, the outline of a rectangle, a filled rectangle and a grid of points">
 
 ## Events
 

@@ -27,6 +27,8 @@ int main(void) {
 }
 ```
 
+<img src="../images/raylib.webp" width="480" alt="A blue circle below the text Esc to exit">
+
 ## Window
 
 | Function | What it does |
@@ -64,6 +66,21 @@ Draw between `BeginDrawing` and `EndDrawing`. Positions are in pixels from the t
 | `void BeginScissorMode(int x, int y, int w, int h)` | Only draws inside this rectangle from now on |
 | `void EndScissorMode(void)` | Draws everywhere again |
 
+For example, between `BeginDrawing` and `EndDrawing`:
+
+```c
+ClearBackground(RAYWHITE);
+DrawLine(30, 110, 110, 40, DARKBLUE);
+DrawCircle(190, 75, 38, ORANGE);
+DrawRectangle(265, 40, 80, 70, GREEN);
+DrawText("Text", 385, 60, 28, PURPLE);
+BeginScissorMode(495, 40, 80, 70); /* cuts off the circle */
+DrawCircle(535, 110, 50, RED);
+EndScissorMode();
+```
+
+<img src="../images/raylib-shapes.webp" width="600" alt="A line, a circle, a rectangle, the word Text and a circle cut off by a scissor rectangle">
+
 ## Mouse
 
 | Function | What it does |
@@ -98,6 +115,41 @@ For vector, matrix and quaternion math, include `raymath.h`, which is complete. 
 ## Colors
 
 `LIGHTGRAY`, `GRAY`, `DARKGRAY`, `YELLOW`, `GOLD`, `ORANGE`, `PINK`, `RED`, `MAROON`, `GREEN`, `LIME`, `DARKGREEN`, `SKYBLUE`, `BLUE`, `DARKBLUE`, `PURPLE`, `VIOLET`, `DARKPURPLE`, `BEIGE`, `BROWN`, `DARKBROWN`, `WHITE`, `BLACK`, `BLANK` (transparent), `MAGENTA` and `RAYWHITE`. Make your own with `(Color){red, green, blue, alpha}`, each from 0 to 255.
+
+<img src="../images/raylib-colors.webp" width="600" alt="The colors with their names">
+
+<details>
+<summary>The program that draws this picture</summary>
+
+```c
+#include "raylib.h"
+
+#define C(color) {#color, color}
+
+int main(void) {
+    struct { const char *name; Color color; } colors[] = {
+        C(LIGHTGRAY), C(GRAY), C(DARKGRAY), C(YELLOW), C(GOLD),
+        C(ORANGE), C(PINK), C(RED), C(MAROON), C(GREEN),
+        C(LIME), C(DARKGREEN), C(SKYBLUE), C(BLUE), C(DARKBLUE),
+        C(PURPLE), C(VIOLET), C(DARKPURPLE), C(BEIGE), C(BROWN),
+        C(DARKBROWN), C(WHITE), C(BLACK), C(MAGENTA), C(RAYWHITE)};
+    InitWindow(600, 320, "Colors");
+    while (!WindowShouldClose()) {
+        BeginDrawing();
+        ClearBackground((Color){90, 94, 104, 255});
+        for (int i = 0; i < 25; i++) {
+            int x = i % 5 * 120, y = i / 5 * 64;
+            DrawRectangle(x + 6, y + 6, 108, 34, colors[i].color);
+            DrawText(colors[i].name, x + 6, y + 44, 13, WHITE);
+        }
+        EndDrawing();
+    }
+    CloseWindow();
+    return 0;
+}
+```
+
+</details>
 
 ## Header
 

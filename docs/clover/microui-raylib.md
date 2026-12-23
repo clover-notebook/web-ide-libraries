@@ -48,6 +48,8 @@ int main(void) {
 }
 ```
 
+<img src="../images/microui.webp" width="480" alt="A window with a slider and a Reset button beside a green circle">
+
 ## mu_raylib_init
 
 ```c

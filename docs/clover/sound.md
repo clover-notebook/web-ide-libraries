@@ -31,6 +31,26 @@ int main(void) {
 }
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/sound-dark.webp">
+  <img src="../images/sound-light.webp" width="394" alt="The sound in Clover: a player with its title and a button to save it">
+</picture>
+
+To see a sound, draw some of its samples with [plot.h](plot.md). These are its first 20 milliseconds:
+
+```c
+plot_chart("A4", "milliseconds", NULL);
+for (int i = 0; i < RATE / 50; i++) {
+    double t = i / (double)RATE;
+    plot("Samples", 1000 * t, 0.4 * sin(2 * 3.14159265 * 440 * t) * exp(-3 * t));
+}
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/sound-samples-dark.webp">
+  <img src="../images/sound-samples-light.webp" width="650" alt="Even waves that slowly get smaller">
+</picture>
+
 ## play_sound
 
 ```c
