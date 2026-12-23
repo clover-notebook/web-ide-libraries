@@ -1,0 +1,263 @@
+{
+  "posix": {
+    "headers": [
+      "aio.h",
+      "arpa/inet.h",
+      "dirent.h",
+      "dlfcn.h",
+      "err.h",
+      "fcntl.h",
+      "fnmatch.h",
+      "ftw.h",
+      "getopt.h",
+      "glob.h",
+      "grp.h",
+      "iconv.h",
+      "ifaddrs.h",
+      "langinfo.h",
+      "libgen.h",
+      "malloc.h",
+      "mqueue.h",
+      "net/if.h",
+      "netdb.h",
+      "netinet/in.h",
+      "netinet/tcp.h",
+      "poll.h",
+      "pthread.h",
+      "pwd.h",
+      "regex.h",
+      "sched.h",
+      "search.h",
+      "semaphore.h",
+      "signal.h",
+      "spawn.h",
+      "strings.h",
+      "sys/epoll.h",
+      "sys/eventfd.h",
+      "sys/file.h",
+      "sys/inotify.h",
+      "sys/ioctl.h",
+      "sys/ipc.h",
+      "sys/mman.h",
+      "sys/msg.h",
+      "sys/resource.h",
+      "sys/select.h",
+      "sys/sem.h",
+      "sys/shm.h",
+      "sys/socket.h",
+      "sys/stat.h",
+      "sys/statvfs.h",
+      "sys/time.h",
+      "sys/times.h",
+      "sys/types.h",
+      "sys/uio.h",
+      "sys/un.h",
+      "sys/utsname.h",
+      "sys/wait.h",
+      "syslog.h",
+      "termios.h",
+      "threads.h",
+      "ucontext.h",
+      "unistd.h",
+      "utime.h",
+      "wordexp.h"
+    ],
+    "uses": []
+  },
+  "gmp": {
+    "headers": [
+      "gmp.h"
+    ],
+    "uses": []
+  },
+  "mpfr": {
+    "headers": [
+      "mpfr.h"
+    ],
+    "uses": [
+      "gmp"
+    ]
+  },
+  "mpc": {
+    "headers": [
+      "mpc.h"
+    ],
+    "uses": [
+      "gmp",
+      "mpfr"
+    ]
+  },
+  "zlib": {
+    "headers": [
+      "zlib.h"
+    ],
+    "uses": []
+  },
+  "zstd": {
+    "headers": [
+      "zstd.h"
+    ],
+    "uses": []
+  },
+  "bzip2": {
+    "headers": [
+      "bzlib.h"
+    ],
+    "uses": []
+  },
+  "curl": {
+    "headers": [
+      "curl/"
+    ],
+    "uses": []
+  },
+  "openssl": {
+    "headers": [
+      "openssl/"
+    ],
+    "uses": []
+  },
+  "sodium": {
+    "headers": [
+      "sodium.h"
+    ],
+    "uses": []
+  },
+  "ncurses": {
+    "headers": [
+      "ncurses.h",
+      "curses.h",
+      "panel.h",
+      "menu.h",
+      "form.h"
+    ],
+    "uses": []
+  },
+  "readline": {
+    "headers": [
+      "readline/readline.h",
+      "readline/history.h"
+    ],
+    "uses": []
+  },
+  "sdl2": {
+    "headers": [
+      "SDL2/",
+      "SDL.h",
+      "SDL_image.h",
+      "SDL_ttf.h",
+      "SDL_mixer.h"
+    ],
+    "uses": []
+  },
+  "opengl": {
+    "headers": [
+      "GL/",
+      "glad/"
+    ],
+    "uses": []
+  },
+  "glfw": {
+    "headers": [
+      "GLFW/glfw3.h"
+    ],
+    "uses": [
+      "opengl"
+    ]
+  },
+  "png": {
+    "headers": [
+      "png.h"
+    ],
+    "uses": []
+  },
+  "jpeg": {
+    "headers": [
+      "jpeglib.h"
+    ],
+    "uses": []
+  },
+  "gsl": {
+    "headers": [
+      "gsl/"
+    ],
+    "uses": []
+  },
+  "fftw": {
+    "headers": [
+      "fftw3.h"
+    ],
+    "uses": []
+  },
+  "libuv": {
+    "headers": [
+      "uv.h"
+    ],
+    "uses": []
+  },
+  "libxml2": {
+    "headers": [
+      "libxml/"
+    ],
+    "uses": []
+  },
+  "jansson": {
+    "headers": [
+      "jansson.h"
+    ],
+    "uses": []
+  },
+  "pcre2": {
+    "headers": [
+      "pcre2.h",
+      "pcre2posix.h"
+    ],
+    "uses": []
+  },
+  "ffi": {
+    "headers": [
+      "ffi.h"
+    ],
+    "uses": []
+  },
+  "zeromq": {
+    "headers": [
+      "zmq.h"
+    ],
+    "uses": []
+  },
+  "lua": {
+    "headers": [
+      "lua.h",
+      "lauxlib.h",
+      "lualib.h"
+    ],
+    "uses": []
+  },
+  "postgresql": {
+    "headers": [
+      "libpq-fe.h",
+      "postgresql/libpq-fe.h"
+    ],
+    "uses": []
+  },
+  "mysql": {
+    "headers": [
+      "mysql.h",
+      "mysql/mysql.h"
+    ],
+    "uses": []
+  },
+  "check": {
+    "headers": [
+      "check.h"
+    ],
+    "uses": []
+  },
+  "cmocka": {
+    "headers": [
+      "cmocka.h"
+    ],
+    "uses": []
+  }
+}

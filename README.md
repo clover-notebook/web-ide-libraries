@@ -27,6 +27,12 @@ The functions of every library, and of Clover's own ones such as `plot.h`, are l
 4. Link its documentation in [docs/README.md](docs/README.md).
 5. In Clover, change the commit and the checksum in `scripts/libraries.mjs`. Older versions of Clover keep using the files they were made for.
 
+## Parameters of other libraries
+
+[signatures](signatures/) lists the parameters of functions from libraries that Clover cannot compile itself, such as MPFR, GMP, zlib, curl, OpenSSL, SDL2, OpenGL and POSIX. Clover downloads the list of a library when a file includes its header, and shows the parameters in the editor. The lists hold names and types only, no code from these libraries.
+
+[signatures.mjs](signatures.mjs) makes them from the headers of Ubuntu 24.04 packages. For MPFR and GMP it takes the names from their manuals, because their headers leave them out. To add a library, add its packages and headers there, run it as its first lines explain, then continue with step 3 above.
+
 ## Documentation
 
 The pages in [docs](docs/README.md) are plain Markdown with relative links, so GitHub Pages can publish the folder later. Clover's own libraries are described in `docs/clover/`, one page for each header. Their code is in [Clover's repository](https://github.com/clover-notebook/website-ide/tree/main/src/headers). When a function changes there, update its page here.
