@@ -78,6 +78,6 @@ A wrong argument stops the program with a message.
 
 ## Header
 
-[sound.h](https://github.com/clover-notebook/website-IDE/blob/main/src/headers/sound.h). Clover plays the sound, so programs that use this header only run in Clover for now.
+[sound.h](https://github.com/clover-notebook/website-ide/blob/main/src/headers/sound.h). Clover plays the sound, so programs that use this header only run in Clover for now.
 
 To play instruments, see [soundfont.h](soundfont.md).

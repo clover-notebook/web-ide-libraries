@@ -70,4 +70,4 @@ A wrong size, a wrong number of channels or a pointer without enough data stops 
 
 ## Header
 
-[picture.h](https://github.com/clover-notebook/website-IDE/blob/main/src/headers/picture.h). Clover shows the picture, so programs that use this header only run in Clover for now.
+[picture.h](https://github.com/clover-notebook/website-ide/blob/main/src/headers/picture.h). Clover shows the picture, so programs that use this header only run in Clover for now.
