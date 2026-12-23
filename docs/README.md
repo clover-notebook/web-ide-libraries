@@ -1,6 +1,6 @@
 # Library documentation
 
-Where to find every function of the libraries in [Clover](https://clover-notebook.net/), the C IDE that runs in the browser. The **Libraries** panel in Clover links to the same pages.
+Where to find every function of the libraries in [Clover](https://ide.clover-notebook.net/), the C IDE that runs in the browser. The **Libraries** panel in Clover links to the same pages.
 
 ## Clover's own libraries
 
