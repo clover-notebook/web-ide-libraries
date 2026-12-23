@@ -116,5 +116,44 @@
       "unity.h": "5d8e2e8a0ae4b6e8a2dd55376a7b7064b3577e57ed6d58d3970aa18d5e954796",
       "unity_internals.h": "7c47a4ca1d74a8f190c4481682c9bb318da8f5d74c8fcff72d13ac5438846cd8"
     }
+  },
+  "signatures": {
+    "name": "Parameters of other C libraries",
+    "version": "Ubuntu 24.04",
+    "license": "Names and types only, see README.md",
+    "source": "https://packages.ubuntu.com/noble/",
+    "files": {
+      "bzip2.json": "fc11f88f60e29f038cc94b07e195a9b09ead7f27c4e6132a657a182d17818ab0",
+      "check.json": "77ee9d436bb69986d2467a6a7a688d9cfd54d92297079ee266a06060756a8bda",
+      "cmocka.json": "25d97e3f10424992ccfe807da055e683acf6b7a9c6962a212cceb8d9ef75d3a2",
+      "curl.json": "c9cadbbcecec943fcbca61c7f503b08377b21d94116f15b8bc46506e6296f8c4",
+      "ffi.json": "2e95a78553aa872a6cf21fdd5799c3305fef742804ec24ea87215d375b382693",
+      "fftw.json": "6ecc475962bd02d78e735591c5fd5bb1fe9319723e90e972e8c7624f0c215038",
+      "glfw.json": "20046e3eede0c081b0e8d88f1fe867b23edb277125b493acab10b3fd0bb26d30",
+      "gmp.json": "bac3b6f6a14f0211ac577090a9b28ef7b62a2b7b6a20f4fc20c1b9c29f380b94",
+      "gsl.json": "8d01615e041b40fd20c4768142e8f24f44ecb37e2ca2e45fb5e62d86c42a4b8d",
+      "headers.json": "8f72ab075abc861731137698f5f9fd9ca5d9a784f548ec3e07f09cb5b4624f62",
+      "jansson.json": "b636caae6706e48763a8b3b667f27edbb36345359729e184efb9f623f9203894",
+      "jpeg.json": "00693c7d0b8f6eccb7b21999286d4652c40b96bcdc5d5203502b74d6777c52a3",
+      "libuv.json": "2ccea49800492ca20d685008d5816d126ab9338a593327227d5fa492e33539c3",
+      "libxml2.json": "9b6c1acb2bd955e6fd2a567ddf50a73fc293ee6a4a8882e9fb66550d16fb6bc6",
+      "lua.json": "20b7267a9d018e327e9822b1206d3b612fa800d13f2c855ab890581b1c1ce70a",
+      "mpc.json": "44a855dae0f3a29c48eaeb0f59031b41132801b84a4404b726b54df3c7df8bae",
+      "mpfr.json": "74e5444080e087a1fa378fe7ff6f32c5d11bc39beaea12478a34ec08653ac044",
+      "mysql.json": "8f8e7207ca64a3e8e8f8c3343357e895c9e29a766b8ae5e51d529255cbac6fe1",
+      "ncurses.json": "1b2ddfcd89c163b77cb33a375980bf6e0e254d86730db4b2d99a9d7b832f25f7",
+      "opengl.json": "2ab7a9ffa3f165c334436142cf062543b2f7026b87b349d3f0c91073185046b8",
+      "openssl.json": "f6d8443cabc954ea05c12cd5aa390303bb90882d853b883c2b598cffa3d71761",
+      "pcre2.json": "72a81c1fbe20dd9c6fa384fc16b01e99a85d7d344f085e3547281287f65f6e30",
+      "png.json": "80d82792ac63908a62a0ceb28d6cd9f5cd928e87b39a347fbf8648df01c59e37",
+      "posix.json": "f70ae6edc305538bdc44954de4c4e53e6c2e9fce90761eb27a60ccfa68832310",
+      "postgresql.json": "33109bfef8ab315b0c7f0c9b4573f240853496fbc5dcfb86b7c9147185988d0e",
+      "readline.json": "7776eabfa688b26f43f2b25faa34b005ea9707c5e613ec5125ea88ad5dc58ea5",
+      "sdl2.json": "1b5dd115a9508b7a5495c154316dd583f7f4e75c51cc48e8d050480a07b8f8bc",
+      "sodium.json": "8d87d35b27266938df2169a0ab3b0f380712aeb8bfe65feffea04f8481aae2b2",
+      "zeromq.json": "2bbdb5541ed61e192eaebcd1bc4c711750a5ebf8c5e7147a68acfd4286ea3b02",
+      "zlib.json": "b301500c2d6aa1f9ff9870f0c5e8469bc278e65d079aa4753361643f4ac9e2b2",
+      "zstd.json": "e1d8e9ad55a5510841c3f1d3242a34cdedfd2882b62f3a8ae6b6c8278bcda6f2"
+    }
   }
 }
