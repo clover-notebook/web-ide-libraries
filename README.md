@@ -17,9 +17,18 @@ The third-party C libraries included in [Clover](https://github.com/clover-noteb
 
 Each folder contains the unchanged source and its license. Trailing spaces were removed from `stb_ds.h`.
 
+The functions of every library, and of Clover's own ones such as `plot.h`, are listed in the [library documentation](docs/README.md).
+
 ## Add or update a library
 
 1. Put its files in a folder, together with its license. The license must be permissive enough for an MIT project.
 2. Update its entry in `libraries.json` and the table above.
 3. Run `node update.mjs` to write the checksums, then commit and push. It prints the checksum of the list.
-4. In Clover, change the commit and the checksum in `scripts/libraries.mjs`. Older versions of Clover keep using the files they were made for.
+4. Link its documentation in [docs/README.md](docs/README.md).
+5. In Clover, change the commit and the checksum in `scripts/libraries.mjs`. Older versions of Clover keep using the files they were made for.
+
+## Documentation
+
+The pages in [docs](docs/README.md) are plain Markdown with relative links, so GitHub Pages can publish the folder later. Clover's own libraries are described in `docs/clover/`, one page for each header. Their code is in [Clover's repository](https://github.com/clover-notebook/IDE_website/tree/main/src/headers). When a function changes there, update its page here.
+
+Clover links to these pages by their file names. Before you rename or move one, change `src/documentation.ts` in Clover.
