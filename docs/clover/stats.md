@@ -110,4 +110,4 @@ Returns the population standard deviation, the square root of `stats_variance`, 
 
 ## Header
 
-[stats.h](https://github.com/clover-notebook/IDE_website/blob/main/src/headers/stats.h). It is plain C99 in a single file and also works outside Clover. Some compilers need `-lm` to link the math library.
+[stats.h](https://github.com/clover-notebook/website-IDE/blob/main/src/headers/stats.h). It is plain C99 in a single file and also works outside Clover. Some compilers need `-lm` to link the math library.

@@ -192,4 +192,4 @@ Going over a limit stops the program with a message that names it, except where 
 
 ## Header
 
-[plot.h](https://github.com/clover-notebook/IDE_website/blob/main/src/headers/plot.h). The drawing is done by Clover, so programs that use this header only run in Clover for now.
+[plot.h](https://github.com/clover-notebook/website-IDE/blob/main/src/headers/plot.h). The drawing is done by Clover, so programs that use this header only run in Clover for now.

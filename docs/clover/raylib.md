@@ -153,4 +153,4 @@ int main(void) {
 
 ## Header
 
-[raylib.h](https://github.com/clover-notebook/IDE_website/blob/main/src/headers/raylib.h). A program that only uses these names should also build with the real raylib.
+[raylib.h](https://github.com/clover-notebook/website-IDE/blob/main/src/headers/raylib.h). A program that only uses these names should also build with the real raylib.
