@@ -104,4 +104,4 @@ Keys 51 to 59 play cymbals, and 60 to 81 play percussion. Both change in pitch w
 
 ## Header
 
-[soundfont.h](https://github.com/clover-notebook/IDE_website/blob/main/src/headers/soundfont.h) and [soundfont.c](https://github.com/clover-notebook/IDE_website/blob/main/src/headers/soundfont.c). They are plain C and also work outside Clover, together with `tsf.h`. One of your files must then define `TSF_IMPLEMENTATION` before it includes `tsf.h`. Clover does this for you.
+[soundfont.h](https://github.com/clover-notebook/website-ide/blob/main/src/headers/soundfont.h) and [soundfont.c](https://github.com/clover-notebook/website-ide/blob/main/src/headers/soundfont.c). They are plain C and also work outside Clover, together with `tsf.h`. One of your files must then define `TSF_IMPLEMENTATION` before it includes `tsf.h`. Clover does this for you.

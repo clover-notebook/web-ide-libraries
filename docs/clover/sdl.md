@@ -103,4 +103,4 @@ Click the picture first, so that it receives the Escape key. `SDL_Event` only ha
 
 ## Header
 
-[SDL.h](https://github.com/clover-notebook/IDE_website/blob/main/src/headers/SDL.h). A program that only uses these names should also build with the real SDL 3.
+[SDL.h](https://github.com/clover-notebook/website-ide/blob/main/src/headers/SDL.h). A program that only uses these names should also build with the real SDL 3.

@@ -1,6 +1,6 @@
 # Clover's C libraries
 
-The third-party C libraries included in [Clover](https://github.com/clover-notebook/IDE_website), the C IDE that runs in the browser. They are kept here so that Clover's own repository stays small. Clover downloads them before a build, always from one fixed commit, and checks every file against [libraries.json](libraries.json).
+The third-party C libraries included in [Clover](https://github.com/clover-notebook/website-ide), the C IDE that runs in the browser. They are kept here so that Clover's own repository stays small. Clover downloads them before a build, always from one fixed commit, and checks every file against [libraries.json](libraries.json).
 
 | Folder | Library | Version | License |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ The functions of every library, and of Clover's own ones such as `plot.h`, are l
 
 ## Documentation
 
-The pages in [docs](docs/README.md) are plain Markdown with relative links, so GitHub Pages can publish the folder later. Clover's own libraries are described in `docs/clover/`, one page for each header. Their code is in [Clover's repository](https://github.com/clover-notebook/IDE_website/tree/main/src/headers). When a function changes there, update its page here.
+The pages in [docs](docs/README.md) are plain Markdown with relative links, so GitHub Pages can publish the folder later. Clover's own libraries are described in `docs/clover/`, one page for each header. Their code is in [Clover's repository](https://github.com/clover-notebook/website-ide/tree/main/src/headers). When a function changes there, update its page here.
 
 The pictures in `docs/images/` are what Clover shows for the code beside them, once in the Light and once in the Dark theme where the colors differ. Clover does not download them. When you change such code, take its picture again.
 
