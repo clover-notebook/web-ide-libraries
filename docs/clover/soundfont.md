@@ -62,6 +62,30 @@ Programs are numbered from 0, in bank 0. The eight programs of a family share on
 | 48 to 55 | Ensemble | 112 to 119 | Percussive |
 | 56 to 63 | Brass | 120 to 127 | Sound effect |
 
+Each sound has its own waveform. These are three of them, playing middle C:
+
+```c
+struct { const char *name; int program; } sounds[] = {{"Organ", 16}, {"Brass", 56}, {"Pipe", 72}};
+tsf *band = tsf_load_clover();
+tsf_set_output(band, TSF_MONO, 44100, 0);
+plot_chart("Middle C", "milliseconds", NULL);
+for (int i = 0; i < 3; i++) {
+    static float skipped[22050], samples[441];
+    tsf_channel_set_presetnumber(band, i, sounds[i].program, 0);
+    tsf_channel_note_on(band, i, 60, 1);
+    tsf_render_float(band, skipped, 22050, 0);
+    tsf_render_float(band, samples, 441, 0);
+    tsf_channel_sounds_off_all(band, i);
+    for (int k = 0; k < 441; k++) plot(sounds[i].name, k / 44.1, samples[k]);
+}
+tsf_close(band);
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/soundfont-waves-dark.webp">
+  <img src="../images/soundfont-waves-light.webp" width="650" alt="Three repeating waves with different shapes">
+</picture>
+
 ## Drums
 
 The drums are program 0 of bank 128. Choose them with `tsf_channel_set_bank_preset(band, 9, 128, 0)`. Each key is a different drum.

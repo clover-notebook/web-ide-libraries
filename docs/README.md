@@ -13,6 +13,10 @@ Where to find every function of the libraries in [Clover](https://clover-noteboo
 | [soundfont.h](clover/soundfont.md) | Instruments and drums for TinySoundFont |
 | [microui_raylib.h](clover/microui-raylib.md) | Shows microui's buttons and sliders in a raylib window |
 
+<a href="clover/plot.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/plot-wave-dark.webp"><img src="images/plot-wave-light.webp" height="120" alt="A line plot made with plot.h"></picture></a>
+<a href="clover/plot.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/plot-heatmap-dark.webp"><img src="images/plot-heatmap-light.webp" height="120" alt="A heatmap made with plot.h"></picture></a>
+<a href="clover/microui-raylib.md"><img src="images/microui.webp" height="120" alt="A window made with microui_raylib.h"></a>
+
 Clover also has its own small versions of two well-known libraries. They support only part of the original, so check these lists first.
 
 | Header | What works in Clover | Official documentation |

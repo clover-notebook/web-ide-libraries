@@ -39,6 +39,23 @@ It prints:
 Mean 5.00, SD 2.00
 ```
 
+The results are up to date after every value. With [plot.h](plot.md), you can watch the mean settle:
+
+```c
+Stats s = {0};
+plot_chart("Mean of dice rolls", "rolls", NULL);
+for (int roll = 1; roll <= 400; roll++) {
+    stats_push(&s, rand() % 6 + 1);
+    plot("Mean so far", roll, stats_mean(&s));
+    plot("Expected", roll, 3.5);
+}
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/stats-mean-dark.webp">
+  <img src="../images/stats-mean-light.webp" width="650" alt="The mean jumps at first and then settles near the expected 3.5">
+</picture>
+
 ## Stats
 
 ```c

@@ -31,6 +31,11 @@ int main(void) {
 }
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/picture-dark.webp">
+  <img src="../images/picture-light.webp" width="394" alt="The gradient in Clover, with its title, its size and a button to save it">
+</picture>
+
 ## show_picture
 
 ```c
