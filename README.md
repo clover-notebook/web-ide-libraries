@@ -17,7 +17,7 @@ The third-party C libraries included in [Clover](https://github.com/clover-noteb
 
 Each folder contains the unchanged source and its license. Trailing spaces were removed from `stb_ds.h`.
 
-The functions of every library, and of Clover's own ones such as `plot.h`, are listed in the [library documentation](docs/README.md).
+The libraries made for Clover Notebook, such as `plot.h`, are in [clover-libraries](https://github.com/clover-notebook/clover-libraries). The [library documentation](docs/README.md) lists where to find the functions of all of them.
 
 ## Add or update a library
 
@@ -35,7 +35,7 @@ The functions of every library, and of Clover's own ones such as `plot.h`, are l
 
 ## Documentation
 
-The pages in [docs](docs/README.md) are plain Markdown with relative links, so GitHub Pages can publish the folder later. Clover's own libraries are described in `docs/clover/`, one page for each header. Their code is in [Clover's repository](https://github.com/clover-notebook/website-ide/tree/main/src/headers). When a function changes there, update its page here.
+The pages in [docs](docs/README.md) are plain Markdown with relative links, so GitHub Pages can publish the folder later. `docs/clover/` describes what Clover's small versions of raylib and SDL support. Their code is in [Clover's repository](https://github.com/clover-notebook/website-ide/tree/main/src/headers). When a function changes there, update its page here. The other pages in that folder only point to [clover-libraries](https://github.com/clover-notebook/clover-libraries), because older versions of Clover link to them.
 
 The pictures in `docs/images/` are what Clover shows for the code beside them, once in the Light and once in the Dark theme where the colors differ. Clover does not download them. When you change such code, take its picture again.
 

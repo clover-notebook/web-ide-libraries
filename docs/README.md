@@ -2,22 +2,20 @@
 
 Where to find every function of the libraries in [Clover](https://ide.clover-notebook.net/), the C IDE that runs in the browser. The **Libraries** panel in Clover links to the same pages.
 
-## Clover's own libraries
+## Libraries made for Clover Notebook
+
+They also work in every other C and C++ program. Their code, their documentation and how to import them are in [clover-libraries](https://github.com/clover-notebook/clover-libraries).
 
 | Header | What it is for |
 | --- | --- |
-| [plot.h](clover/plot.md) | Line plots, bar charts, histograms and heatmaps |
-| [stats.h](clover/stats.md) | Mean, range, variance and standard deviation of a stream of numbers |
-| [picture.h](clover/picture.md) | Shows pixels as a picture |
-| [sound.h](clover/sound.md) | Plays the samples a program computes |
-| [soundfont.h](clover/soundfont.md) | Instruments and drums for TinySoundFont |
-| [microui_raylib.h](clover/microui-raylib.md) | Shows microui's buttons and sliders in a raylib window |
+| [plot.h](https://github.com/clover-notebook/clover-libraries/blob/main/plot/README.md) | Line plots, bar charts, histograms and heatmaps |
+| [stats.h](https://github.com/clover-notebook/clover-libraries/blob/main/stats/README.md) | Mean, range, variance and standard deviation of a stream of numbers |
+| [picture.h](https://github.com/clover-notebook/clover-libraries/blob/main/picture/README.md) | Shows pixels as a picture |
+| [sound.h](https://github.com/clover-notebook/clover-libraries/blob/main/sound/README.md) | Plays the samples a program computes |
+| [soundfont.h](https://github.com/clover-notebook/clover-libraries/blob/main/soundfont/README.md) | Instruments and drums for TinySoundFont |
+| [microui_raylib.h](https://github.com/clover-notebook/clover-libraries/blob/main/microui_raylib/README.md) | Shows microui's buttons and sliders in a raylib window |
 
-<a href="clover/plot.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/plot-wave-dark.webp"><img src="images/plot-wave-light.webp" height="120" alt="A line plot made with plot.h"></picture></a>
-<a href="clover/plot.md"><picture><source media="(prefers-color-scheme: dark)" srcset="images/plot-heatmap-dark.webp"><img src="images/plot-heatmap-light.webp" height="120" alt="A heatmap made with plot.h"></picture></a>
-<a href="clover/microui-raylib.md"><img src="images/microui.webp" height="120" alt="A window made with microui_raylib.h"></a>
-
-Clover also has its own small versions of two well-known libraries. They support only part of the original, so check these lists first.
+Clover also has its own small versions of two well-known libraries, for programs that run in the browser. They support only part of the original, so check these lists first. In other programs, use the original libraries.
 
 | Header | What works in Clover | Official documentation |
 | --- | --- | --- |
