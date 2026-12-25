@@ -1,6 +1,6 @@
 # Library documentation
 
-Where to find every function of the libraries in [Clover](https://ide.clover-notebook.net/), the C IDE that runs in the browser. The **Libraries** panel in Clover links to the same pages.
+Where to find every function of the libraries in [Clover](https://ide.clover-notebook.net/), the C and C++ IDE that runs in the browser, with every version from C90 to C23 and from C++98 to C++26. The **Libraries** panel in Clover links to the same pages.
 
 ## Libraries made for Clover Notebook
 
@@ -48,7 +48,7 @@ miniaudio has no finished list of functions yet, so its manual is the best overv
 
 ## Standard C
 
-The ISO C standard is not free to read online. These links open [cppreference](https://en.cppreference.com/w/c/header.html), the usual reference, with one page for each header.
+The ISO C standard is not free to read online. These links open [cppreference](https://en.cppreference.com/w/c/header.html), the usual reference, with one page for each header. The list has the headers of every version, from C90 to C23. Each page says which version added what.
 
 [assert.h](https://en.cppreference.com/c/header/assert),
 [complex.h](https://en.cppreference.com/c/header/complex),
