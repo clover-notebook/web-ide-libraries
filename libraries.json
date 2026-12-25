@@ -155,5 +155,15 @@
       "zlib.json": "b301500c2d6aa1f9ff9870f0c5e8469bc278e65d079aa4753361643f4ac9e2b2",
       "zstd.json": "e1d8e9ad55a5510841c3f1d3242a34cdedfd2882b62f3a8ae6b6c8278bcda6f2"
     }
+  },
+  "tzdata": {
+    "name": "Time zone database",
+    "version": "2026f",
+    "license": "Public domain",
+    "source": "https://www.iana.org/time-zones",
+    "files": {
+      "LICENSE": "9b2fb10b9350696442333e17a80e8ac9eea1134b1e8bf697dc4061a2aa34ab6b",
+      "tzdata.zi": "76f36b09780cd03f8d0576d0208813395e01bbc9bd861e9bdeadb4db35721fda"
+    }
   }
 }
