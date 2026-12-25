@@ -13,9 +13,10 @@ The third-party C libraries included in [Clover](https://github.com/clover-noteb
 | [sqlite](sqlite/) | [SQLite](https://sqlite.org) | 3.55.0 | Public domain |
 | [stb](stb/) | [stb_ds, stb_image, stb_image_resize2, stb_image_write](https://github.com/nothings/stb) | 0.98, 2.30, 2.18, 1.16 | MIT or public domain |
 | [tinysoundfont](tinysoundfont/) | [TinySoundFont, TinyMidiLoader](https://github.com/schellingb/TinySoundFont) | 0.9, 0.7 | MIT (tsf.h), zlib (tml.h) |
+| [tzdata](tzdata/) | [Time zone database](https://www.iana.org/time-zones), for `<chrono>` in C++ | 2026f | Public domain |
 | [unity](unity/) | [Unity](https://github.com/ThrowTheSwitch/Unity) | 2.7.2 | MIT |
 
-Each folder contains the unchanged source and its license. Trailing spaces were removed from `stb_ds.h`.
+Each folder contains the unchanged source and its license. Trailing spaces were removed from `stb_ds.h`. The file in `tzdata` comes from the Python package [tzdata](https://pypi.org/project/tzdata/) 2026.6.
 
 The libraries made for Clover Notebook, such as `plot.h`, are in [clover-libraries](https://github.com/clover-notebook/clover-libraries). The [library documentation](docs/README.md) lists where to find the functions of all of them.
 
