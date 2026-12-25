@@ -1,6 +1,6 @@
 # Clover's C libraries
 
-The third-party C libraries included in [Clover](https://github.com/clover-notebook/website-ide), the C IDE that runs in the browser. They are kept here so that Clover's own repository stays small. Clover downloads them before a build, always from one fixed commit, and checks every file against [libraries.json](libraries.json).
+The third-party C libraries included in [Clover](https://github.com/clover-notebook/website-ide), the C and C++ IDE that runs in the browser, with every version from C90 to C23 and from C++98 to C++26. They are kept here so that Clover's own repository stays small. Clover downloads them before a build, always from one fixed commit, and checks every file against [libraries.json](libraries.json).
 
 | Folder | Library | Version | License |
 | --- | --- | --- | --- |
