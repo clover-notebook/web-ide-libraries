@@ -3,3 +3,4 @@
 # Third-party code. GitHub folds it in pull requests.
 *.c linguist-vendored linguist-generated
 *.h linguist-vendored linguist-generated
+*.hpp linguist-vendored linguist-generated
