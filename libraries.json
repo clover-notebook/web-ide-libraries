@@ -1,4 +1,14 @@
 {
+  "chipmunk": {
+    "name": "Chipmunk2D",
+    "version": "7.0.3",
+    "license": "MIT",
+    "source": "https://github.com/slembcke/Chipmunk2D",
+    "files": {
+      "LICENSE.txt": "109cedb0301cba4e05fa99241f162bdad015c9541ae84b420b0148ac1ea588e2",
+      "chipmunk.zip": "abf31da0127352ac0a5d253e8dd7e62500dcef2cc937d50af4323e91ba62d4db"
+    }
+  },
   "cjson": {
     "name": "cJSON",
     "version": "1.7.19",
@@ -8,6 +18,84 @@
       "LICENSE": "732884bb2b5adf43f599a580e8ad9a613b471b7c5c33b7c93488589588506fe1",
       "cJSON.c": "298581a04a36c0165da4b0aade235c23088cb2faa58651d720ea2f3706ed0b0d",
       "cJSON.h": "25b0145150d500498e4d209cec69c18c42cf818bffcc54690be3b895a2a16dee"
+    }
+  },
+  "doctest": {
+    "name": "doctest",
+    "version": "2.5.3",
+    "license": "MIT",
+    "source": "https://github.com/doctest/doctest",
+    "files": {
+      "LICENSE.txt": "0fe0b331fa1513dcce8604ff1fa925f32d1cea17d8aeb1c2471fad40d291adc5",
+      "doctest.h": "cfd518a3ef90f67e1f3ba514df23fb3627437de1a2feeba78cf5062a40021421"
+    }
+  },
+  "eigen": {
+    "name": "Eigen",
+    "version": "5.0.1",
+    "license": "MPL-2.0",
+    "source": "https://gitlab.com/libeigen/eigen",
+    "files": {
+      "COPYING.APACHE": "03379001a7b12a2ec997a25554247d985270b353c10d5bafee9ac8d6519820b7",
+      "COPYING.BSD": "51928dce36213c5333ba3172e847d735d4c6e9b7ff2722a326c49067155b82eb",
+      "COPYING.MINPACK": "c87b7f8ee88f6195e91743820c00354833583aef091b72e2d4a49c8e28e798a0",
+      "COPYING.MPL2": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "COPYING.README": "db640ff2bd90c6abd6a4d3fbb351e0ee4d555417cf840492054d1cbb2ea85644",
+      "eigen.zip": "29227208ae8a76c0c80164b660f239f1d0e2fd013ea24f9a598f43957a0e043e"
+    }
+  },
+  "fastnoiselite": {
+    "name": "FastNoise Lite",
+    "version": "1.1.1",
+    "license": "MIT",
+    "source": "https://github.com/Auburn/FastNoiseLite",
+    "files": {
+      "FastNoiseLite.h": "7a2890885782c4aba37045b5540ec97bb0b63c0902d63761c7bf3c787283b293",
+      "LICENSE": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0"
+    }
+  },
+  "fmt": {
+    "name": "{fmt}",
+    "version": "12.2.1",
+    "license": "MIT",
+    "source": "https://github.com/fmtlib/fmt",
+    "files": {
+      "LICENSE": "a65fcc5a1095fc33cc37e4fff69366e49d7e92f613558a2b95ed1b70e33758b4",
+      "args.h": "ce9705a22f68469891cba708b3c4ae459edb3f41c8a83f891e93013d485190f8",
+      "base.h": "69af049b3bdb13b1c233970398660a149f2792f17e3d436f36a5d1cc4315345b",
+      "chrono.h": "a2e569b0f671e89e7691cdd8653d4f695da25174d9c203a2434ce62ed34a2b40",
+      "color.h": "80db3364b9f5b8247f4012d05d1353be1d0aed7c1b5bd65bdcd2817d50b64e7c",
+      "compile.h": "e078563fc110d8e582a568ac70a0006b18cb39b54ac949df2750225b9a981103",
+      "core.h": "eb71f8be534cb6e0806dd583b8487d4160e5338c59ff3d76986ca08f16ce3e30",
+      "format-inl.h": "4ef7a3280f278ab07a5e4679cbeb7c5ac2bb3acccf1a29e451fcf0be5cd4bd5d",
+      "format.h": "5e740d482da59d18744ee2065fcfef721a332f88d09872139733fe8822ba3c2a",
+      "os.h": "b43e2f2e3683bcc930d8011199b811ecb6c4480d876ad453e15f6a58ec7ccc80",
+      "ostream.h": "663ab18a9c1cf8e7687d61ceb1acdcecd8c6484621855453fe83bc467c1b44c5",
+      "printf.h": "9c3421258aff344e27b36fe9f894b361d1865875aa781e4b392e60b2f1ebecc1",
+      "ranges.h": "0a9297b2feb4443413807ff5bc03e82b4671c150fdfadc869b009ff90b6015a1",
+      "std.h": "d1c8b567f2588083426cef615807e82f9038940ee8014af5853d49783c654c14",
+      "xchar.h": "1d68c1ed984d18ea267f02583e91e8297be8d23ccd3659fc5c3145bc1cbf2f25"
+    }
+  },
+  "glm": {
+    "name": "GLM",
+    "version": "1.0.3",
+    "license": "MIT",
+    "source": "https://github.com/g-truc/glm",
+    "files": {
+      "copying.txt": "62d2d642c7d054d4fb4c9b42faad617d6c88fcd91e317f8035aa9f277cc159c3",
+      "glm.zip": "8c39c6502d489e8c378ccfd27a2ed59c58bcdfa9f09c537964c460843583dd24"
+    }
+  },
+  "json": {
+    "name": "JSON for Modern C++",
+    "version": "3.12.0",
+    "license": "MIT",
+    "source": "https://github.com/nlohmann/json",
+    "files": {
+      "LICENSE.MIT": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603",
+      "json.hpp": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+      "json_fwd.hpp": "fb6aa70cbece087f37ab4685c182b287c53be54f785f981b9db9d30d2d028b37"
     }
   },
   "kann": {
@@ -39,6 +127,35 @@
       "kiss_fftr.h": "a0f72c1bddc3126d7a51ad80e965b58f6af77e4419aa882a0b11951e783632a8"
     }
   },
+  "libtommath": {
+    "name": "LibTomMath",
+    "version": "1.3.0",
+    "license": "Unlicense",
+    "source": "https://github.com/libtom/libtommath",
+    "files": {
+      "LICENSE": "2fa64b163659f41965c9815882a8296d3d03ff546b76153e11445f9bdecf955a",
+      "libtommath.zip": "5e3fed22d9a9437d747fc68cd9d1702f580fe62fd604c4c2cbd1239bf21fcb20"
+    }
+  },
+  "magic_enum": {
+    "name": "Magic Enum",
+    "version": "0.10.0",
+    "license": "MIT",
+    "source": "https://github.com/Neargye/magic_enum",
+    "files": {
+      "LICENSE": "7240d196079161cabea66b2b4e52d83d0946ab74900ea4dacd5e50d6bcac4510",
+      "magic_enum.hpp": "699f0f3f7674c7cd29f04412946d7d4f1b1875db49bc4b7ac3ef88b3043bb89b",
+      "magic_enum_all.hpp": "1a14d4209c4cb9ea61febf80f40f3e35055f6247d60fd08f70b192b9a0618a98",
+      "magic_enum_bitwise.hpp": "242224685d3f7a45e1597eff48a21182481f29795bc0fe3ec50c1f244ed254cc",
+      "magic_enum_containers.hpp": "ee0a6f3166af69d3ffb99dc228c65736c2561cea451c832f5b7ab6a0a03f51b7",
+      "magic_enum_flags.hpp": "7b7acb3124034e11d382c0ed415846b9cd1946963d51f550eb7db7126aa31f14",
+      "magic_enum_format.hpp": "021851f22ba410cc7538f40fd85b90ec2a0799ff9d4a49e8bd422655dd96a500",
+      "magic_enum_fuse.hpp": "df5c2b8fda6e1d330128526ce1e5eaa0f1d94cfd08acef524f78783d6100aee7",
+      "magic_enum_iostream.hpp": "6b3437f1a51d9be4e39e885c97197da5f9a6adc7f3fbc6a8488994c6853b3d37",
+      "magic_enum_switch.hpp": "97a43ec7078a39abfb00431edf7ec71ab7abe3e3fd2bcdb46d63855e32caf87f",
+      "magic_enum_utility.hpp": "10a7417ed4a712d7656a2c2f1ce401ad07bec7196eb45c74494dac98994e9a9e"
+    }
+  },
   "microui": {
     "name": "microui",
     "version": "2.02",
@@ -60,6 +177,56 @@
       "miniaudio.h": "6b376c7fbb1352ba1e0e432ab66069b335ea9405e45cb6c30b97ef0f3c9c3e0e"
     }
   },
+  "miniz": {
+    "name": "miniz",
+    "version": "3.1.2",
+    "license": "MIT",
+    "source": "https://github.com/richgel999/miniz",
+    "files": {
+      "LICENSE": "0115478d567121238cf6cc1c0c361926cf07a49d9e4c9e66da97fac6a01646b3",
+      "miniz.c": "f23204efee2bfaffb72a974d2e28c64c3c1d9787144b5c5890f129c465e467bd",
+      "miniz.h": "f0b67217bdd8e45b74eb9b7c2c7ae20ed6760a1d76f3276b93617039ebd082df",
+      "miniz_common.h": "f1ba29821c8caef83585b328196aa346c5da7c82890a70a3d10d77c6cec0ed39",
+      "miniz_tdef.c": "85b93205232d51d092f24041934d951f11f9edc02df1f475e8ceb7b281a1e7f6",
+      "miniz_tdef.h": "d62da02953c3834dfcbde4db026c6d9345013ef9b0e53185131016a3a4e48c33",
+      "miniz_tinfl.c": "2296ebd21ef9af5ebbefd5b454d4bb67d8fb4af2d24945e7fb32114374f75a76",
+      "miniz_tinfl.h": "da4850920fdf09f8877d9affabe1ebba1852ce4b1ebbd121f2ba7a7ea8e57e5d",
+      "miniz_zip.c": "b70e502c425e2a31146178c1466dccaf1874390009950774be2be9bd4ec908a9",
+      "miniz_zip.h": "b062a5def545445c73fd1d664e35a89165dfb0d996ab848f507244e819cfcf04"
+    }
+  },
+  "monocypher": {
+    "name": "Monocypher",
+    "version": "4.0.3",
+    "license": "BSD-2-Clause or CC0-1.0",
+    "source": "https://github.com/LoupVaillant/Monocypher",
+    "files": {
+      "LICENCE.md": "a5781770269d2516e52ba4863f790c10a16da4089a1e81823aee19ff1e9026b0",
+      "monocypher.c": "f1f838cdd483bdebe0df0ff5c5ed60535e496f769c6a2f933ac4c0b114207123",
+      "monocypher.h": "fcaf6ed771358bb4f40fba016f6518ae86ec02b1b877d2cc35ad92d3a26fd7b3"
+    }
+  },
+  "nanosvg": {
+    "name": "NanoSVG",
+    "version": "2026-07-10",
+    "license": "zlib",
+    "source": "https://github.com/memononen/nanosvg",
+    "files": {
+      "LICENSE.txt": "e82bc3dd03400aecabe12201219ba14750dbc4b36faab58663a7a6068548d372",
+      "nanosvg.h": "e34fd5d084be106cea972d19ce5d27fd96d17ba89f8d06bdceee058420c8b2b0",
+      "nanosvgrast.h": "79a9c5f4db19debf9f3a648a1589e96d92854f245a5cb4f3d823f263785234d8"
+    }
+  },
+  "qrcodegen": {
+    "name": "QR Code generator",
+    "version": "1.8.0",
+    "license": "MIT",
+    "source": "https://github.com/nayuki/QR-Code-generator",
+    "files": {
+      "qrcodegen.c": "300eff07ee25baaa7578f20284411638154716379437391e7e689c0e6ce81403",
+      "qrcodegen.h": "e82df4bff37d18b5863b9e7486fe6bda1b6cda8c3b9ecebfec473907265cb589"
+    }
+  },
   "raymath": {
     "name": "raymath",
     "version": "2.0, from raylib 5.5",
@@ -68,53 +235,6 @@
     "files": {
       "LICENSE": "6e8cf5cadc8b3ee7d4f6f9923aac47648d1d99e16aada9ec4dbd554c11ac1833",
       "raymath.h": "9fa884cf6b6a4701bc13a7000d6e303a9f2db3695d6b45d4b20ff6e18b971d31"
-    }
-  },
-  "sqlite": {
-    "name": "SQLite",
-    "version": "3.55.0",
-    "license": "Public domain",
-    "source": "https://sqlite.org",
-    "files": {
-      "LICENSE": "d8f1b04ef229780480712e3c84e312479a274138fdea102020581cbc81c649b7",
-      "sqlite3.c": "d16663a4682aed21b2e595c68d94758b94c1efba655636093cf18f12b4c1df5a",
-      "sqlite3.h": "40f64c4288bb9ec835d5f8926bfcbb610e715af625d4041a4d82beaaa3945ed6"
-    }
-  },
-  "stb": {
-    "name": "stb_ds, stb_image, stb_image_resize2, stb_image_write",
-    "version": "0.98, 2.30, 2.18, 1.16",
-    "license": "MIT or public domain",
-    "source": "https://github.com/nothings/stb",
-    "files": {
-      "LICENSE": "200dab47499993b0a8858437d05b601dc62079de2c97f31965e591990c5a2de9",
-      "stb_ds.h": "02168751f5abc9f4d1fe697026864c9a48ba36da8a58980ad7eadfa0303606e3",
-      "stb_image.h": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3",
-      "stb_image_resize2.h": "173e654634f6ccaad98f603e686ea212eec1fe8ea6d2a5e5e8056efa10ae3880",
-      "stb_image_write.h": "cbd5f0ad7a9cf4468affb36354a1d2338034f2c12473cf1a8e32053cb6914a05"
-    }
-  },
-  "tinysoundfont": {
-    "name": "TinySoundFont, TinyMidiLoader",
-    "version": "0.9, 0.7",
-    "license": "MIT (tsf.h), zlib (tml.h)",
-    "source": "https://github.com/schellingb/TinySoundFont",
-    "files": {
-      "LICENSE": "7862dc58bdc360bb2cebfea3e9756c0505cde9222b518c3a16967ef72662c749",
-      "tml.h": "e0136a411378f27f20894bf8132f53dcb5240c148cb56ab09283e4c4454b6ae8",
-      "tsf.h": "e531a86a2f0ff61b7188cdf6a19aeae7d8ea169428b296670ad1e92af5bb430d"
-    }
-  },
-  "unity": {
-    "name": "Unity",
-    "version": "2.7.2",
-    "license": "MIT",
-    "source": "https://github.com/ThrowTheSwitch/Unity",
-    "files": {
-      "LICENSE.txt": "ec6cf55f05ba2aa538b9677b2481b9ac14a87c63594fce8a0677d4f71c583980",
-      "unity.c": "c9b35a0467e3b2d4ea2ddb86925c322a67a2922aa1a48f732d1dc1237a5b998b",
-      "unity.h": "5d8e2e8a0ae4b6e8a2dd55376a7b7064b3577e57ed6d58d3970aa18d5e954796",
-      "unity_internals.h": "7c47a4ca1d74a8f190c4481682c9bb318da8f5d74c8fcff72d13ac5438846cd8"
     }
   },
   "signatures": {
@@ -156,6 +276,62 @@
       "zstd.json": "e1d8e9ad55a5510841c3f1d3242a34cdedfd2882b62f3a8ae6b6c8278bcda6f2"
     }
   },
+  "sqlite": {
+    "name": "SQLite",
+    "version": "3.55.0",
+    "license": "Public domain",
+    "source": "https://sqlite.org",
+    "files": {
+      "LICENSE": "d8f1b04ef229780480712e3c84e312479a274138fdea102020581cbc81c649b7",
+      "sqlite3.c": "d16663a4682aed21b2e595c68d94758b94c1efba655636093cf18f12b4c1df5a",
+      "sqlite3.h": "40f64c4288bb9ec835d5f8926bfcbb610e715af625d4041a4d82beaaa3945ed6"
+    }
+  },
+  "stb": {
+    "name": "stb_ds, stb_image, stb_image_resize2, stb_image_write",
+    "version": "0.98, 2.30, 2.18, 1.16",
+    "license": "MIT or public domain",
+    "source": "https://github.com/nothings/stb",
+    "files": {
+      "LICENSE": "200dab47499993b0a8858437d05b601dc62079de2c97f31965e591990c5a2de9",
+      "stb_ds.h": "02168751f5abc9f4d1fe697026864c9a48ba36da8a58980ad7eadfa0303606e3",
+      "stb_image.h": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3",
+      "stb_image_resize2.h": "173e654634f6ccaad98f603e686ea212eec1fe8ea6d2a5e5e8056efa10ae3880",
+      "stb_image_write.h": "cbd5f0ad7a9cf4468affb36354a1d2338034f2c12473cf1a8e32053cb6914a05"
+    }
+  },
+  "tinyexpr": {
+    "name": "TinyExpr",
+    "version": "1.1.1",
+    "license": "zlib",
+    "source": "https://github.com/codeplea/tinyexpr",
+    "files": {
+      "LICENSE": "d5c1816fe55f43fe3f3224755d3d2808817d44e80c4538ef48c1d43b34ceb7db",
+      "tinyexpr.c": "42b0e09cff56fca65f9c209928dedba97a877b868d747035d4595910c2316201",
+      "tinyexpr.h": "419d14d333ba33710fb8b2249e8287816c9d38759a8889fd0253a342676a7387"
+    }
+  },
+  "tinysoundfont": {
+    "name": "TinySoundFont, TinyMidiLoader",
+    "version": "0.9, 0.7",
+    "license": "MIT (tsf.h), zlib (tml.h)",
+    "source": "https://github.com/schellingb/TinySoundFont",
+    "files": {
+      "LICENSE": "7862dc58bdc360bb2cebfea3e9756c0505cde9222b518c3a16967ef72662c749",
+      "tml.h": "e0136a411378f27f20894bf8132f53dcb5240c148cb56ab09283e4c4454b6ae8",
+      "tsf.h": "e531a86a2f0ff61b7188cdf6a19aeae7d8ea169428b296670ad1e92af5bb430d"
+    }
+  },
+  "tomlplusplus": {
+    "name": "toml++",
+    "version": "3.5.3",
+    "license": "MIT",
+    "source": "https://github.com/marzer/tomlplusplus",
+    "files": {
+      "LICENSE": "529bc3900a9571e49db285b0df432397e70b881cc3bf48de6667ae74ff4b06d8",
+      "toml.hpp": "589423542a1cf3a60c5369071ce86f017f837b357c2d5307f7f7767c9f6be551"
+    }
+  },
   "tzdata": {
     "name": "Time zone database",
     "version": "2026f",
@@ -164,6 +340,45 @@
     "files": {
       "LICENSE": "9b2fb10b9350696442333e17a80e8ac9eea1134b1e8bf697dc4061a2aa34ab6b",
       "tzdata.zi": "76f36b09780cd03f8d0576d0208813395e01bbc9bd861e9bdeadb4db35721fda"
+    }
+  },
+  "unity": {
+    "name": "Unity",
+    "version": "2.7.2",
+    "license": "MIT",
+    "source": "https://github.com/ThrowTheSwitch/Unity",
+    "files": {
+      "LICENSE.txt": "ec6cf55f05ba2aa538b9677b2481b9ac14a87c63594fce8a0677d4f71c583980",
+      "unity.c": "c9b35a0467e3b2d4ea2ddb86925c322a67a2922aa1a48f732d1dc1237a5b998b",
+      "unity.h": "5d8e2e8a0ae4b6e8a2dd55376a7b7064b3577e57ed6d58d3970aa18d5e954796",
+      "unity_internals.h": "7c47a4ca1d74a8f190c4481682c9bb318da8f5d74c8fcff72d13ac5438846cd8"
+    }
+  },
+  "utf8proc": {
+    "name": "utf8proc",
+    "version": "2.12.0",
+    "license": "MIT",
+    "source": "https://github.com/JuliaStrings/utf8proc",
+    "files": {
+      "LICENSE.md": "3b510150d34f248a221bb88e1d811238d6c6c18b51231822c42974c39bb07256",
+      "utf8proc.c": "f38438eb986ba7eedad0f2e820a70fae1aaf05197364ba0381a5e84775099ef8",
+      "utf8proc.h": "08da85e820efaa3613500946c26b2dc427a07f76001ed7c16bc90f298b814c35",
+      "utf8proc_data.c": "b4911d4162d216afa612317a9b981851e15d672f4d93b25f3a1eb986f8c0aedb"
+    }
+  },
+  "uthash": {
+    "name": "uthash",
+    "version": "2.4.0",
+    "license": "BSD-1-Clause",
+    "source": "https://github.com/troydhanson/uthash",
+    "files": {
+      "LICENSE": "40f48f89e1d0095bf1c5fb4d00affd74959c3ff77463b672cf7fac547d1d6465",
+      "utarray.h": "36a1f209ca75fa210b5ef8eeca66f656a1d6981c9d3c64cd61141baedb9e3c94",
+      "uthash.h": "1636295b3b97fe8b7b76677bba2de782b0daef5d5f0fa26c471d39967c505d3b",
+      "utlist.h": "6aa27f17f55e1126ce2fe2fff58eef48993cff98ffc88871f2394e9fe36aabdb",
+      "utringbuffer.h": "eb6f214eb53192c69d3fc6b05784ec21ce1bf9726cafe1eed8d924f5f13cbeb1",
+      "utstack.h": "35718c7840db4a8ad88693b76e06b843b5c6e38da7ebe7e918f21342d3a71b39",
+      "utstring.h": "bfb85b00cc7042d5ecffc82409347b205768f3e8376ea6506c6b85c16421a4a5"
     }
   }
 }
